@@ -1,1 +1,1 @@
-This project mocks Google Keep and is part of a classroom-led training program. ![Brand Page](C:/Users/preyadav1/Desktop/assets/MGMResorts_github)
+This project mocks Google Keep and is part of a classroom-led training program. ![mgmresorts_github](https://user-images.githubusercontent.com/20334180/45686287-a80a2f00-bb69-11e8-877a-8196c690119d.png)
